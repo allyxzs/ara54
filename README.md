@@ -76,6 +76,18 @@ Uma sessão é marcada como saída rápida quando ocorre o evento de saída com 
 - O snippet depende do suporte a `PerformanceObserver` para cada métrica e ignora recursos não suportados.
 - Não há autenticação ou isolamento multi-tenant na API inicial. Use um gateway autenticado e configure limites antes de expor a ingestão à internet.
 
+## Testes
+
+Testes da API de ingestão em modo local (coleta e resumo, teto de payload, CORS fechado por padrão e travessia de caminho), sem ClickHouse:
+
+```bash
+npm test
+```
+
+## Licença
+
+MIT. Consulte [`LICENSE`](LICENSE).
+
 ## Estrutura
 
 ```text
